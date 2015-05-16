@@ -21,4 +21,5 @@ Automatic Hammerer comsumes RF to perform Hammering automatically. You can put, 
 ![](http://puu.sh/hPcVk/76761d22e7.jpg)
 
 ## Images
+![](http://puu.sh/hPcWQ/a6a20ea9e3.jpg)
 ![](http://puu.sh/hPcVZ/4b9065368d.jpg)
